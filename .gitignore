@@ -1,0 +1,20 @@
+# Installed dependencies and generated output
+node_modules/
+vendor/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Local Python environments and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Local editor integration
+.github/instructions/okahu.instructions.md
